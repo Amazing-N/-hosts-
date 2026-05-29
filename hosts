@@ -1,0 +1,47 @@
+#屏蔽云视听小电视
+
+127.0.0.1 *.aisee.tv
+127.0.0.1 aisee.tv
+127.0.0.1 *.snm.gd.cn
+127.0.0.1 snm.gd.cn
+127.0.0.1 snm0516.aisee.tv
+127.0.0.1 api.snm0516.aisee.tv
+127.0.0.1 cm.snm0516.aisee.tv
+127.0.0.1 app.snm0516.aisee.tv
+127.0.0.1 data.snm0516.aisee.tv
+127.0.0.1 grpc.snm0516.aisee.tv
+127.0.0.1 dataflow.snm0516.aisee.tv
+127.0.0.1gtm.yst.aisee.tv
+127.0.0.1gtmnb.yst.aisee.tv
+127.0.0.1 ottaaa.yst.aisee.tv
+127.0.0.1 ottaaanb.yst.aisee.tv
+127.0.0.1 proving.yst.aisee.tv
+127.0.0.1 httpdns.bilivideo.com
+127.0.0.1 upos-sz-mirrorcos.bilivideo.com
+127.0.0.1 upos-sz-mirror08h.bilivideo.com
+127.0.0.1 ali-bj-pcdn-14.snm0516.aisee.tv
+127.0.0.1 broadcast-service.snm0516.aisee.tv
+
+#B站和云视听小电视共用
+127.0.0.1 203.107.1.34
+127.0.0.1 203.107.1.65
+127.0.0.1 203.107.1.66
+
+#云视听IP地址
+127.0.0.1 42.101.55.135
+127.0.0.1 47.99.134.108
+127.0.0.1 61.164.114.91
+127.0.0.1 81.69.192.254
+127.0.0.1 82.156.104.30
+127.0.0.1 111.48.88.171
+127.0.0.1 118.212.52.35
+127.0.0.1 159.75.113.64
+127.0.0.1 183.240.170.18
+127.0.0.1 183.204.78.234
+127.0.0.1 120.220.165.188
+
+#B站视频封面
+#127.0.0.1 i0.hdslb.com
+#127.0.0.1 i1.hdslb.com
+#127.0.0.1 i2.hdslb.com
+
